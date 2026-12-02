@@ -1,0 +1,22 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite databases
+instance/
+*.db
+
+# Uploaded personal images
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Environment variables and secrets
+.env
+
+# IDE settings
+.vscode/
